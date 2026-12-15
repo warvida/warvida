@@ -34,7 +34,7 @@
 
 Selamat datang di profil GitHub resmi **Warvida** — *Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan*.
 
-Seluruh ekosistem ini dibangun di atas satu prinsip yang jernih: **persiapan perang adalah agar tetap damai atau mencari kemenangan.** Pasar keuangan global bergerak 24/7 tanpa mengenal lelah; karena itu ketenangan hidup dan kesejahteraan jangka panjang menuntut sistem yang disiplin, terukur, dan tangguh menghadapi gejolak.
+Seluruh ekosistem ini dibangun di atas satu prinsip yang jernih: **persiapan perang/berjuang adalah agar tetap damai dan mencari kemenangan.** Pasar keuangan global bergerak 24/7 tanpa mengenal lelah; karena itu ketenangan hidup dan kesejahteraan jangka panjang menuntut sistem yang disiplin, terukur, dan tangguh menghadapi gejolak.
 
 Ekosistem `@warvida` menghimpun arsitektur mesin keuangan, riset kuantitatif, otomasi eksekusi, serta aplikasi web aktif yang dirancang untuk melahirkan, menjaga, dan menumbuhkan **kehidupan yang bernilai**—hidup yang **damai, sejahtera, dan bahagia**.
 
