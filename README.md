@@ -30,7 +30,7 @@
 
 ---
 
-## Profil Utama · Kehidupan yang Bernilai
+## Profil Utama · Filosofi Warvida
 
 Selamat datang di profil GitHub resmi **Warvida** — *Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan*.
 
