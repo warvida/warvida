@@ -30,9 +30,9 @@
 
 ---
 
-## Profil Utama · Filosofi Warvida
+## · Filosofi Warvida
 
-Selamat datang di profil GitHub resmi **Warvida** — *Kehidupan yang Bernilai · Startup Bonsai Mesin Warvida*.
+Selamat datang di profil GitHub resmi **Warvida** — *Menjalani Kehidupan yang Bernilai · Startup Mesin Keuangan · Bonsai Mesin Warvida*.
 
 Seluruh ekosistem ini dibangun di atas satu prinsip yang jernih: **Persiapan perang/berjuang karena cinta keindahan dan kedamaian** Pasar keuangan global bergerak 24/7 tanpa mengenal lelah; karena itu ketenangan hidup dan kesejahteraan jangka panjang menuntut sistem yang disiplin, terukur, dan tangguh menghadapi gejolak.
 
