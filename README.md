@@ -10,7 +10,7 @@
   <a href="https://surga.gitlab.io"><img src="https://img.shields.io/badge/Portal-Arsip-0E0E11?style=flat-square&logo=gitlab&logoColor=D4AF37" alt="Portal Arsip" /></a>
   <a href="https://x.com/warvida"><img src="https://img.shields.io/badge/X-@warvida-0E0E11?style=flat-square&logo=x&logoColor=E4E4E7" alt="X @warvida" /></a>
   <a href="https://t.me/warvida"><img src="https://img.shields.io/badge/Telegram-@warvida-0E0E11?style=flat-square&logo=telegram&logoColor=E4E4E7" alt="Telegram @warvida" /></a>
-  <a href="mailto:warsaldo@proton.me"><img src="https://img.shields.io/badge/Email-Hubungi-0E0E11?style=flat-square&logo=protonmail&logoColor=D4AF37" alt="Email Warvida" /></a>
+  <a href="mailto:warvida@proton.me"><img src="https://img.shields.io/badge/Email-Hubungi-0E0E11?style=flat-square&logo=protonmail&logoColor=D4AF37" alt="Email Warvida" /></a>
 </p>
 
 </div>
