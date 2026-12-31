@@ -103,5 +103,5 @@ Pindah tahap karena syaratnya tercapai, bukan karena tanggal.
 </p>
 
 <div align="center">
-  <img src="./assets/warvida-footer.svg" alt="Warvida — Membangun sistem yang tangguh demi kehidupan yang bernilai—damai, sejahtera, dan bahagia." width="100%" />
+  <img src="./assets/warvida-footer.svg" alt="Warvida — Membangun sistem yang tangguh demi kehidupan yang bernilai—damai, sejahtera, dan bahagia. @2027" width="100%" />
 </div>
