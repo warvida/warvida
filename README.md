@@ -17,7 +17,7 @@
 
 Selamat datang di profil resmi Warvida.
 
-## Apa Itu Bonsai Mesin Warvida?
+## Apa Itu Bonsai Mesin Wang?
 
 Warvida dirawat seperti pohon bonsai yang tumbuh bertahap dan terukur. Modalnya berasal dari profit sendiri, dibantu tim AI untuk analisis dan pengawasan, sementara keputusan serta tanggung jawab tetap di tangan manusia.
 
